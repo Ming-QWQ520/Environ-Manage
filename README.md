@@ -10,6 +10,9 @@
 - **完整性校验**：SHA-256 / MD5 校验和验证 + 下载字节数比对，校验和缺失时降级为大小校验。
 - **多版本共存**：SDK 采用 `versions\<sdk>\<版本>` 布局，`<sdk>\current` 目录 junction 指向当前版本，一条命令切换。
 
+
+A TUI / CLI download manager for Windows dev environments (Rust, Python, Node.js, JDK, Go, .NET): mirror fallback, SHA-256 verification and multi-version switching.
+
 ---
 
 ## 支持的环境
